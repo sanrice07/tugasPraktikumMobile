@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69200350803",
+    "project_id": "ikhsan-a591b",
+    "storage_bucket": "ikhsan-a591b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69200350803:android:8bd69460adb08b3eb180a6",
+        "android_client_info": {
+          "package_name": "com.example.tugas_9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDivecgRwhUswD-087K2uJggDvhNm2eKWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
